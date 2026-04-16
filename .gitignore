@@ -1,0 +1,19 @@
+# Generated build output
+build/
+cmake-build-debug/
+
+# macOS
+.DS_Store
+
+# CMake generated
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Xcode / CLion
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.idea/
+.cache/
